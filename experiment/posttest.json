@@ -15,7 +15,7 @@
 		"c": "Unbounded",
 		"d": "Bounded"
 	},
-	"correctAnswer": "c"
+	"correctAnswer": "b"
 }, {
 	"question": "<img src='images/post_q.PNG'.",
 	"answers": {
